@@ -1,0 +1,219 @@
+/* --- 1. Base Setup & Variables --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --brand-yellow: #facc15; /* Industrial Safety Yellow */
+    --brand-yellow-hover: #eab308;
+    --dark-bg: #111827;      /* Deep Charcoal / Black */
+    --light-bg: #f3f4f6;     /* Light Gray */
+    --text-main: #374151;    /* Dark Gray for text */
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-main);
+    background-color: var(--light-bg);
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Impact', 'Arial Black', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--dark-bg);
+}
+
+/* --- 2. Navigation --- */
+header {
+    background-color: var(--dark-bg);
+    padding: 1rem 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 4px solid var(--brand-yellow);
+}
+
+header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: 900;
+    color: var(--white);
+    font-family: 'Impact', sans-serif;
+}
+
+.logo span {
+    color: var(--brand-yellow);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+
+.nav-links a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--brand-yellow);
+}
+
+/* --- Buttons --- */
+.btn-nav {
+    background-color: var(--brand-yellow);
+    color: var(--dark-bg) !important;
+    padding: 0.5rem 1.2rem;
+    border-radius: 4px;
+}
+
+.btn-nav:hover {
+    background-color: var(--brand-yellow-hover);
+}
+
+.btn-primary {
+    display: inline-block;
+    background-color: var(--brand-yellow);
+    color: var(--dark-bg);
+    padding: 1rem 2.5rem;
+    font-size: 1.25rem;
+    font-weight: bold;
+    text-decoration: none;
+    text-transform: uppercase;
+    border-radius: 4px;
+    margin-top: 1.5rem;
+    transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: var(--brand-yellow-hover);
+}
+
+/* --- 3. Hero Section --- */
+.hero {
+    background-color: var(--dark-bg);
+    color: var(--white);
+    text-align: center;
+    padding: 8rem 2rem;
+    background-image: linear-gradient(rgba(17, 24, 39, 0.9), rgba(17, 24, 39, 0.9)); /* Add background image URL here later */
+    background-size: cover;
+    background-position: center;
+    border-bottom: 8px solid var(--brand-yellow);
+}
+
+.hero h1 {
+    color: var(--white);
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.25rem;
+    max-width: 700px;
+    margin: 0 auto;
+    color: #d1d5db;
+}
+
+/* --- 4. Layout Sections --- */
+.section-container {
+    padding: 5rem 5%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    position: relative;
+    display: inline-block;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    width: 60%;
+    height: 4px;
+    background-color: var(--brand-yellow);
+    bottom: -10px;
+    left: 20%;
+}
+
+.bg-dark {
+    background-color: var(--dark-bg);
+}
+
+.text-light {
+    color: var(--white);
+}
+
+/* Grids */
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 2rem;
+}
+
+/* --- 5. Cards --- */
+.service-card {
+    background-color: var(--white);
+    padding: 2.5rem 1.5rem;
+    border-radius: 6px;
+    border-top: 5px solid var(--dark-bg);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    border-top-color: var(--brand-yellow);
+}
+
+.service-card h3 {
+    margin-bottom: 1rem;
+}
+
+.project-card {
+    background-color: var(--white);
+    border-radius: 6px;
+    overflow: hidden;
+    text-align: left;
+}
+
+.img-placeholder {
+    height: 250px;
+    background-color: #6b7280;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+    font-weight: bold;
+}
+
+.project-info {
+    padding: 1.5rem;
+    border-bottom: 5px solid var(--brand-yellow);
+}
+
+/* --- 6. Footer --- */
+footer {
+    background-color: #0
